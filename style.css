@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9ecf, #ff66b2);
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #ff4da6, #ff99cc);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    font-style: italic;
+    opacity: 0.9;
+}
+/* NAVIGATION */
+nav {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    text-align: center;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+}
+
+nav a {
+    display: inline-block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: white;
+    color: #ff3399;
+    border-radius: 30px;
+}
+
+/* MAIN CONTENT CARD */
+section {
+    background: white;
+    margin: 40px auto;
+    width: 85%;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* TITLES */
+h1, h2 {
+    color: #ff3399;
+    text-align: center;
+}
+
+h3 {
+    color: #cc0066;
+}
+
+/* BUTTONS */
+.button {
+    background: linear-gradient(to right, #ff4da6, #ff99cc);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(255, 0, 102, 0.4);
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 15px;
+    border: 1px solid #ffb3d9;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #ff3399;
+}
+
+/* LESSON CARDS */
+.lesson-box {
+    background: linear-gradient(145deg, #fff0f5, #ffe6f0);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    box-shadow: 0 8px 15px rgba(255, 105, 180, 0.2);
+}
+
+.lesson-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255, 0, 102, 0.3);
+}
+
+/* FOOTER */
+footer {
+    background: #ff4da6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-weight: 600;
+}
+.lesson-box {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    transition: 0.4s;
+    box-shadow: 0 15px 30px rgba(255, 0, 102, 0.15);
+}
+
+.lesson-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(255, 0, 102, 0.25);
+}
+
+.button {
+    background: linear-gradient(to right, #ff4da6, #ff99cc);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(255,0,102,0.4);
+}
